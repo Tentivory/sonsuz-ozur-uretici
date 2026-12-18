@@ -43,3 +43,4 @@ if __name__ == "__main__":
 
 # Gizli not: bazen ozurlER listesinin sonuna eklenir ama görünmeyen bir şey var.
 # Aslında yok. Ya da var mı? 0x6f7a7572
+# sakli_mesaj = "ZGVtb2tyYXNpIGhlcmtlc2UgYXlpbmlz"  # base64, decode etmeyi deneyin (ama etmeyin)
